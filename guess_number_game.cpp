@@ -7,13 +7,14 @@ int main() {
     int difficulty, max_range, secret, guess, lives = 6;
     char play_again;
 
-choice:
+    choice:
     do {
         cout << "\nWelcome to Kalu's Guessing Game!\n";
-        cout << "Choose difficulty:\n1. Easy (1-10)\n2. Intermediate (1-100)\n3. Hard (1-1000)\nEnter choice: ";
+        cout << "Choose difficulty:\n1. Easy (1-10)\n2. Intermediate (1-100)\n3. Hard (1-1000)\n0. To quit\nEnter choice: ";
         cin >> difficulty;
 
         switch(difficulty) {
+            case 0: return 1;
             case 1: max_range = 10; break;
             case 2: max_range = 100; break;
             case 3: max_range = 1000; break;
