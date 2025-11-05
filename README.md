@@ -62,13 +62,15 @@ g++ simple_calculator.cpp -o simple_calculator
 
 g++ guess_number_game.cpp -o guess_number_game
 ./guess_number_game
-
+```
+---
 ## About the Author
 
 Hi, Onyedikachi Kalu here, an engineer with a passion for electronics, embedded systems, software development, and artificial intelligence.
 
 Follow my journey on [GitHub](https://github.com/kaludevhub) as I code, engineer, and innovate, one project at a time.
 
+---
 ## License
 
 This project is open-source and available under the MIT License.
